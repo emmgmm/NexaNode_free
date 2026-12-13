@@ -1,0 +1,1 @@
+{"description":"NexaCloud 免费容器 VLESS 节点(XHTTP + WS):Node 外壳 + 官方 Xray-core 内核","engines":{"node":">=18"},"main":"server.js","name":"free-nexa-node","private":true,"scripts":{"postinstall":"node scripts/download-xray.js","start":"node server.js"},"type":"commonjs","version":"1.1.0"}
